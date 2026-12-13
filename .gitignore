@@ -1,0 +1,11 @@
+# Dépendances
+node_modules/
+
+# Fichiers sensibles
+.env
+
+# Fichiers générés
+dist/
+
+# Logs
+*.log
